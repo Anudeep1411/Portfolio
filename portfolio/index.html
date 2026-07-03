@@ -6,9 +6,27 @@
   <meta name="description" content="Thota Krishna Anudeep portfolio - Java, DSA, full-stack web development, React, Spring Boot, REST APIs and project work." />
   <meta name="theme-color" content="#070912" />
   <title>Thota Krishna Anudeep | Full Stack Developer Portfolio</title>
+  <meta property="og:title" content="Thota Krishna Anudeep | Developer Portfolio" />
+  <meta property="og:description" content="Java, DSA and full-stack developer portfolio featuring projects, coding profiles, certificates and resume." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="hero-pc-portrait.png" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="page-loader" aria-label="Loading portfolio">
+    <div class="loader-card">
+      <span class="loader-logo">KA</span>
+      <strong>Building the experience</strong>
+      <small>Java • React • DSA</small>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
   <div class="ambient-bg" aria-hidden="true">
     <span class="orb orb-one"></span>
     <span class="orb orb-two"></span>
@@ -39,6 +57,7 @@
         <a href="#profiles">Profiles</a>
         <a href="#certificates">Certificates</a>
         <a href="#contact">Contact</a>
+        <a class="nav-cta" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
     </nav>
   </header>
@@ -47,7 +66,7 @@
     <section class="hero section">
       <div class="hero-copy reveal">
         <p class="eyebrow">Java Developer • Full Stack Web • DSA</p>
-        <h1>Designing software that feels clear, fast, and useful.</h1>
+        <h1>Building clean digital products with code, logic, and thoughtful design.</h1>
         <p class="hero-text">
           I am Thota Krishna Anudeep, a Computer Science Engineering student focused on Java,
           Data Structures and Algorithms, React.js, Spring Boot, REST APIs, MySQL, and MongoDB.
@@ -60,7 +79,7 @@
 
         <div class="social-row" aria-label="Profile links">
           <a href="https://www.linkedin.com/in/anudeepkrishna/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/Anudeep1411" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/Anudeep1411" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://leetcode.com/u/anudeep___14/" target="_blank" rel="noopener">LeetCode</a>
           <a href="https://www.geeksforgeeks.org/profile/krishnaa0z0z" target="_blank" rel="noopener">GeeksforGeeks</a>
           <a href="https://www.hackerrank.com/profile/krishnaanudeep5" target="_blank" rel="noopener">HackerRank</a>
@@ -69,7 +88,7 @@
         <div class="hero-metrics" aria-label="Portfolio highlights">
           <div>
             <strong>2+</strong>
-            <span>Production-style projects</span>
+            <span>Portfolio-ready projects</span>
           </div>
           <div>
             <strong>8.2</strong>
@@ -84,7 +103,8 @@
 
       <aside class="hero-visual reveal" aria-label="Animated profile visual">
         <div class="portrait-shell">
-          <div class="portrait-card">
+          <div class="availability-pill"><span></span> Open to SDE internships & entry-level roles</div>
+          <div class="portrait-card tilt-card">
             <img class="hero-portrait-img" src="hero-pc-portrait.png" alt="Animated portrait of Thota Krishna Anudeep at a developer PC setup" />
             <div class="image-vignette"></div>
           </div>
@@ -106,6 +126,21 @@
       <span>DSA</span>
     </section>
 
+    <section class="premium-strip section reveal" aria-label="Current focus">
+      <div>
+        <span>Current Focus</span>
+        <strong>Strengthening Java DSA, backend APIs, and polished full-stack product UI.</strong>
+      </div>
+      <div>
+        <span>Portfolio Signal</span>
+        <strong>Projects include live demos, source code, responsive design, and practical workflows.</strong>
+      </div>
+      <div>
+        <span>Developer Mindset</span>
+        <strong>Clean code, consistent practice, and user-focused problem solving.</strong>
+      </div>
+    </section>
+
     <section id="about" class="section about-section">
       <div class="section-label reveal">About</div>
       <div class="about-grid">
@@ -122,6 +157,11 @@
             Passionate about solving real-world problems, improving coding skills through consistent DSA practice,
             and developing scalable software solutions.
           </p>
+          <div class="about-highlights">
+            <span>Full-stack foundations</span>
+            <span>DSA-first problem solving</span>
+            <span>Responsive product UI</span>
+          </div>
         </div>
       </div>
     </section>
@@ -175,7 +215,7 @@
       </div>
 
       <div class="project-list">
-        <article class="project-card reveal">
+        <article class="project-card reveal tilt-card">
           <div class="project-index">01</div>
           <div>
             <div class="project-meta">
@@ -194,13 +234,13 @@
               <li>Organized the project for future topic expansion and scalability.</li>
             </ul>
             <div class="project-actions">
-              <a href="https://dsa-visualizer-six-cyan.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
-              <a href="https://github.com/Anudeep1411/dsa-visualizer" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://dsa-visualizer-six-cyan.vercel.app/" target="_blank" rel="noopener">Live Demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Anudeep1411/dsa-visualizer" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
 
-        <article class="project-card reveal">
+        <article class="project-card reveal tilt-card">
           <div class="project-index">02</div>
           <div>
             <div class="project-meta">
@@ -220,8 +260,8 @@
               <li>Built responsive React interface for a clean end-to-end career workflow.</li>
             </ul>
             <div class="project-actions">
-              <a href="https://careerguide-ai-one.vercel.app/" target="_blank" rel="noopener">Live Demo</a>
-              <a href="https://github.com/Anudeep1411/careerguide-ai" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://careerguide-ai-one.vercel.app/" target="_blank" rel="noopener">Live Demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Anudeep1411/careerguide-ai" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
@@ -293,14 +333,14 @@
         <span>Kadapa, Andhra Pradesh, India</span>
         <div class="contact-buttons">
           <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-          <a href="https://github.com/Anudeep1411" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/Anudeep1411" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Thota Krishna Anudeep. Built with HTML, CSS, and JavaScript.</p>
+    <p>© <span id="year"></span> Thota Krishna Anudeep. Designed & developed with HTML, CSS, JavaScript and a focus on premium UI.</p>
     <a href="#home">Back to top</a>
   </footer>
 
